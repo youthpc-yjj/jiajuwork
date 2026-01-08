@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of 家境 AI - 智能家具场景合成",
+  "description": "一款基于 Gemini AI 的家居装修合成工具，可将家具照片完美融入您的房屋实拍图中，并支持通过中文指令进行细节调整与优化。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
